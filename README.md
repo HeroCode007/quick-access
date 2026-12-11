@@ -42,7 +42,7 @@ Any static host works, because Google sign-in and "install to home screen" need 
 Anyone who finds the URL still cannot see your files: they would need to sign in to *your* Google account.
 
 ### 4. Connect on your phone
-Open the hosted URL → **Settings** → paste the Client ID → **Save** → **Connect Google Drive**. Optionally paste a **Start folder ID** (the last part of the Drive folder URL) so Files opens straight into your `Laptop` folder. Then use the browser menu → **Add to Home screen**.
+Shortcut: open `https://YOU.github.io/quick-access/#cid=YOUR_CLIENT_ID` once and the ID is filled in for you. Or: open the hosted URL → **Settings** → paste the Client ID → **Save** → **Connect Google Drive**. Optionally paste a **Start folder ID** (the last part of the Drive folder URL) so Files opens straight into your `Laptop` folder. Then use the browser menu → **Add to Home screen**.
 
 ## Features
 

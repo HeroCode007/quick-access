@@ -596,6 +596,11 @@ async function openPreview(f) {
 }
 
 /* ------------------------------------------------------------------ boot */
+// One-tap phone setup: open  <app-url>#cid=<client id>  once. The hash never leaves the device.
+{
+  const m = /[#&]cid=([\w.-]+\.apps\.googleusercontent\.com)/.exec(location.hash);
+  if (m) { store.set('clientId', m[1]); store.del('demo'); history.replaceState(null, '', location.pathname + location.search); }
+}
 buildChrome();
 drive.restore();
 history.replaceState(snap(), '');

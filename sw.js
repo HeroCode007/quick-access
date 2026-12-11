@@ -1,5 +1,5 @@
 // Caches the app shell only. Google API traffic is never cached.
-const CACHE = 'quick-access-v1';
+const CACHE = 'quick-access-v2';
 const SHELL = ['./', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest', 'icon.svg'];
 
 self.addEventListener('install', (e) => {
